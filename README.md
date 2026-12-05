@@ -100,6 +100,10 @@ All numbers come from running `python analysis.py`. They are associations, not c
 - **Region labels come from 2015/2016** and are assumed not to change. Gambia could not be assigned a region.
 - Each score is an average from a survey sample (the Gallup World Poll), and each WHR edition averages several survey years. Small year-to-year changes may be within sampling error, and consecutive editions partly share the same underlying survey data, so they are not fully independent.
 
+## Improvement after peer review
+
+A classmate reviewed the project and could identify its purpose, main finding and limitation. Their suggestion was that the global trend chart made readers compare the numbers themselves to see how far the mean had moved. In response, I added a **grey dotted baseline at the 2015 mean (5.418)** to `images/global_score_by_year.png` (one `ax.axhline` call in `analysis.py`). The rise to 5.497 in 2019, and the small 2016 dip to 5.411 below the 2015 level, are now visible at a glance. No numbers or tables changed.
+
 ## How to run
 
 Tested on macOS with Python 3.12.
