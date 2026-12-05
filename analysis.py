@@ -260,6 +260,8 @@ def make_charts(trend, change, corr, region_score, n_panel, n_both):
             linewidth=2, label="Mean score")
     ax.plot(trend.index, trend["median"], marker="s", color="#ff7f0e",
             linewidth=2, linestyle="--", label="Median score")
+    ax.axhline(trend.loc[2015, "mean"], color="grey", linestyle=":",
+               label=f"2015 mean (baseline, {trend.loc[2015, 'mean']:.3f})")
     for y, v in trend["mean"].items():
         ax.annotate(f"{v:.3f}", (y, v), textcoords="offset points",
                     xytext=(0, 8), ha="center", fontsize=9)
